@@ -351,9 +351,8 @@
 .privacy-strip { display: flex; align-items: center; gap: 13px; border: 1px solid var(--border); background: color-mix(in oklch, var(--surface) 80%, transparent); padding: 17px; }
 .privacy-icon { display: grid; width: 38px; height: 38px; flex: 0 0 auto; place-items: center; border: 1px solid color-mix(in oklch, var(--positive) 32%, var(--border)); border-radius: 50%; color: var(--positive); }
 
-.dollar-cursor { position: fixed; z-index: 100; display: grid; width: 30px; height: 30px; place-items: center; border: 1px solid transparent; border-radius: 50%; pointer-events: none; background: linear-gradient(var(--surface), var(--surface)) padding-box, linear-gradient(135deg, var(--primary), var(--secondary)) border-box; box-shadow: 0 0 18px color-mix(in oklch, var(--primary) 45%, transparent); color: var(--foreground); font-family: var(--font-mono); font-size: 14px; font-weight: 700; }
+.dollar-cursor { position: fixed; z-index: 9999; display: grid; width: 30px; height: 30px; place-items: center; border: 1px solid transparent; border-radius: 50%; pointer-events: none; background: linear-gradient(var(--surface), var(--surface)) padding-box, linear-gradient(135deg, var(--primary), var(--secondary)) border-box; box-shadow: 0 0 18px color-mix(in oklch, var(--primary) 45%, transparent); color: var(--foreground); font-family: var(--font-mono); font-size: 14px; font-weight: 700; }
 .dollar-cursor span { background: linear-gradient(135deg, var(--foreground), var(--primary)); background-clip: text; color: transparent; }
-@media (pointer: fine) { body.has-dollar-cursor, body.has-dollar-cursor * { cursor: none !important; } }
 
 @keyframes ticker-scroll { to { transform: translateX(-50%); } }
 @keyframes status-pulse { 50% { opacity: .55; } }
