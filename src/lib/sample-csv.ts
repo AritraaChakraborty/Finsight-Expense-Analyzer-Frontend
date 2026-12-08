@@ -1,0 +1,18 @@
+const SAMPLE_ROWS = [
+  ["2026-12-01", "UPI/SWIGGY/ORDER/DELHI", "845"],
+  ["2026-12-02", "UPI/UBER/TRIP/BENGALURU", "390"],
+  ["2026-12-03", "NETFLIX INDIA SUBSCRIPTION", "649"],
+  ["2026-12-03", "BLINKIT GROCERY DELIVERY", "1245"],
+  ["2026-12-04", "AMAZON PAY INDIA", "2899"],
+  ["2026-12-04", "ZOMATO ORDER MUMBAI", "720"],
+  ["2026-12-05", "SPOTIFY PREMIUM", "119"],
+  ["2026-12-05", "IRCTC E-TICKET", "1860"],
+  ["2026-12-06", "UPI/ZEPTO/DAILY/CHENNAI", "532"],
+  ["2026-12-06", "FLIPKART ONLINE PAYMENT", "7499"],
+  ["2026-12-07", "JIO FIBER MONTHLY BILL", "999"],
+  ["2026-12-08", "NEFT/ANNUAL INSURANCE PREMIUM", "45000"],
+];
+
+export function buildSampleCsv(): string {
+  return ["date,description,amount", ...SAMPLE_ROWS.map((row) => row.join(","))].join("\n");
+}
